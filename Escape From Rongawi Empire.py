@@ -1453,7 +1453,7 @@ class Game:
         self.paused_total_ms = 0
         self.pause_started_ms = None
         self.final_elapsed_ms = 0
-        self.start_level(30)
+        self.start_level(1)
 
     def start_level(self, level):
         self.level = level
