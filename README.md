@@ -35,7 +35,7 @@ Berlatar tahun 1842 di penjara bawah tanah Kekaisaran Rongawi, pemain berperan s
    ```
 4. **Jalankan permainan:**
    ```bash
-   python escape_from_rongawi_audio_no_html.py
+   python escape_from_rongawi_empire.py
    ```
 
 ---
